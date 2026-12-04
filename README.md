@@ -19,7 +19,7 @@
 
 <div align="center">
 
-  <a href="https://github.com/JakwirCode">
+  <a href="https://github.com/jakwircode">
     <img src="https://img.shields.io/badge/GitHub-JakwirCode-0b4251?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
