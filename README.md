@@ -6,7 +6,7 @@
 
 <div align="center">
   <p>
-    <em>“Building technology with purpose.”</em>
+    <em>“More than just a coding buddy.”</em>
   </p>
   <sub>
     <strong>Software Development</strong> &nbsp;·&nbsp; 
@@ -20,7 +20,7 @@
 <div align="center">
 
   <a href="https://github.com/jakwircode">
-    <img src="https://img.shields.io/badge/GitHub-JakwirCode-0b4251?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-jakwircode-0b4251?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
   <a href="mailto:hello@jakwircode.com">
@@ -105,6 +105,10 @@ We collaborate with developers, communities, organizations, and businesses — f
   </a>
 
 </div>
+
+<br/>
+
+---
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0b4251&section=footer" width="100%" alt="Footer"/>
